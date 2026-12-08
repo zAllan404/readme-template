@@ -44,6 +44,26 @@
   <a href="#-licença">Licença</a>
 </p>
 
+## 📌 Descrição do Entregável
+
+Este projeto tem como entregável principal {Descreva o produto, sistema ou solução desenvolvida}, criado com o propósito de {explique brevemente o objetivo da entrega}.
+
+Ao final do desenvolvimento, espera-se disponibilizar uma solução que permita {descreva o resultado esperado e o que o usuário poderá realizar}.
+
+### 📦 O que será entregue?
+
+- **{Produto principal}:** {Descrição do que será desenvolvido}.
+- **Código-fonte:** {Arquivos e códigos utilizados na implementação do projeto}.
+- **Documentação:** {Instruções de instalação, configuração e utilização}.
+- **Demonstração:** {Apresentação visual do funcionamento do projeto}.
+- **{Material adicional}:** {Outros materiais relevantes, caso existam}.
+
+### 🎯 Resultado Esperado
+
+{Descreva os resultados que se pretende alcançar com o projeto, os benefícios proporcionados e como a solução atenderá ao objetivo proposto.}
+
+---
+
 <!-- PROJECT'S TITLE -->
 
 <h1 align="center">
