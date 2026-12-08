@@ -1315,18 +1315,21 @@ We appreciate everyone who contributed to the development and evolution of this 
 <!-- 📄 LICENSE                                              -->
 <!-- ====================================================== -->
 
+<!-- ANCHOR FOR THE ENGLISH LICENSE SECTION -->
 <a id="en-license"></a>
 
 ## 📄 License
 
-This project is licensed under the **{License Name}** License.
+This project is licensed under the **MIT License**.
 
-See the [LICENSE](LICENSE) file for more information about the terms of use, distribution, and modification of the project.
+The MIT License allows the use, copying, modification, distribution, and commercial use of the software, provided that the copyright notice and license text are preserved.
 
+See the [LICENSE](LICENSE) file for the complete license terms.
+
+<!-- Link to return to the English navigation menu -->
 <p align="right">
   <a href="#menu-en">⬆️ Back to menu</a>
 </p>
-
 ---
 
 <!-- ====================================================== -->
