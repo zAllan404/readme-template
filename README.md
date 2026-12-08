@@ -33,6 +33,10 @@
   🚀 {Nome do Projeto} | Concluído ✅
 </h1>
 
+<h1 align="center">
+  🚧 {Nome do Projeto} | Em Construção 🚧
+</h1>
+
 <!--
   MODELO ALTERNATIVO: PROJETO EM ANDAMENTO
 
