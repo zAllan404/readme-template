@@ -680,11 +680,6 @@ Consulte o arquivo [LICENSE](LICENSE) para conhecer os termos completos da licen
   <a href="#menu-pt">⬆️ Voltar ao menu</a>
 </p>
 
-<!-- Link para retornar ao menu em português -->
-<p align="right">
-  <a href="#menu-pt">⬆️ Voltar ao menu</a>
-</p>
-
 ---
 
 <!-- ====================================================== -->
@@ -1337,6 +1332,7 @@ See the [LICENSE](LICENSE) file for the complete license terms.
 <p align="right">
   <a href="#menu-en">⬆️ Back to menu</a>
 </p>
+
 ---
 
 <!-- ====================================================== -->
