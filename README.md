@@ -1,35 +1,36 @@
 <!-- SELETOR DE IDIOMA | LANGUAGE SELECTOR -->
-<h2 align="center">
+<h2 align="center" id="seletor-de-idioma">
   🌎 Selecione seu idioma | Select your language
 </h2>
 
 <p align="center">
-  <a href="#-português-brasil">
+  <a href="#menu-pt">
     🇧🇷 Português (Brasil)
   </a>
-	
-  <a href="#-english">
+  &nbsp; • &nbsp;
+  <a href="#menu-en">
     🇺🇸 English
   </a>
 </p>
 
 ---
 
-<!-- Versão em português brasileiro -->
+<!-- VERSÃO EM PORTUGUÊS BRASILEIRO -->
 
-<!-- MODELO PROJETO EM ANDAMENTO -->
-<h1 align="center"> 
-	🚧 {Nome do repositório} - Em contrução 🚧
+<!-- PROJETO EM ANDAMENTO -->
+<h1 align="center">
+  🚧 {Nome do repositório} - Em Construção 🚧
 </h1>
-
----
 
 <!-- PROJETO FINALIZADO -->
 <h1 align="center">
-🚀✅ {Nome do repositório} - Concluído ✅🚀
+  🚀✅ {Nome do repositório} - Concluído ✅🚀
 </h1>
 
-<!-- Menu de navegação -->
+<!-- ÂNCORA DO MENU EM PORTUGUÊS -->
+<a id="menu-pt"></a>
+
+<!-- MENU DE NAVEGAÇÃO | PORTUGUÊS -->
 <p align="center">
   <strong>🇧🇷 Português (Brasil):</strong><br>
   <a href="#-sobre-o-projeto">Sobre</a> •
@@ -44,7 +45,11 @@
   <a href="#-licença">Licença</a>
 </p>
 
-<!-- English version -->
+---
+
+<!-- CONTEÚDO EM PORTUGUÊS AQUI -->
+
+<!-- VERSÃO EM INGLÊS -->
 
 <!-- PROJECT UNDER DEVELOPMENT -->
 <h1 align="center">
@@ -56,7 +61,10 @@
   🚀✅ {Repository Name} - Completed ✅🚀
 </h1>
 
-<!-- Navigation menu -->
+<!-- ENGLISH MENU ANCHOR -->
+<a id="menu-en"></a>
+
+<!-- NAVIGATION MENU | ENGLISH -->
 <p align="center">
   <strong>🇺🇸 English:</strong><br>
   <a href="#-about-the-project">About</a> •
@@ -70,3 +78,7 @@
   <a href="#-contributors">Contributors</a> •
   <a href="#-license">License</a>
 </p>
+
+---
+
+<!-- CONTENT IN ENGLISH HERE -->
