@@ -1,81 +1,76 @@
 <!-- SELETOR DE IDIOMA | LANGUAGE SELECTOR -->
-<h2 align="center" id="seletor-de-idioma">
+<h2 align="center">
   🌎 Selecione seu idioma | Select your language
 </h2>
 
 <p align="center">
-  <a href="#menu-pt">
-    🇧🇷 Português (Brasil)
-  </a>
+  <a href="#menu-pt">🇧🇷 Português (Brasil)</a>
   &nbsp; • &nbsp;
-  <a href="#menu-en">
-    🇺🇸 English
-  </a>
+  <a href="#menu-en">🇺🇸 English</a>
 </p>
 
 ---
 
-<!-- VERSÃO EM PORTUGUÊS BRASILEIRO -->
-
-<!-- PROJETO EM ANDAMENTO -->
-<h1 align="center">
-  🚧 {Nome do repositório} - Em Construção 🚧
-</h1>
-
-<!-- PROJETO FINALIZADO -->
-<h1 align="center">
-  🚀✅ {Nome do repositório} - Concluído ✅🚀
-</h1>
-
-<!-- ÂNCORA DO MENU EM PORTUGUÊS -->
+<!-- MENU DE NAVEGAÇÃO | PORTUGUÊS -->
 <a id="menu-pt"></a>
 
-<!-- MENU DE NAVEGAÇÃO | PORTUGUÊS -->
 <p align="center">
-  <strong>🇧🇷 Português:</strong><br>
-  <a href="#-sobre-o-projeto">Sobre</a> •
-  <a href="#-objetivos">Objetivos</a> •
+  <strong>🇧🇷 Português (Brasil)</strong>
+</p>
+
+<p align="center">
+  <a href="#-descrição-do-entregável">Descrição do Entregável</a> •
+  <a href="#-sobre-o-projeto">Sobre o Projeto</a> •
   <a href="#-funcionalidades">Funcionalidades</a> •
-  <a href="#-tecnologias-utilizadas">Tecnologias</a> •
-  <a href="#-estrutura-do-projeto">Estrutura</a> •
-  <a href="#-como-executar">Como executar</a> •
-  <a href="#-demonstração">Demonstração</a> •
-  <a href="#-melhorias-futuras">Melhorias futuras</a> •
-  <a href="#-autor">Autor</a> •
+  <a href="#-layout">Layout</a> •
+  <a href="#-widgets">Widgets</a> •
+  <a href="#-demonstração">Demonstração</a>
+</p>
+
+<p align="center">
+  <a href="#-pré-requisitos">Pré-requisitos</a> •
+  <a href="#-como-instalar-e-rodar-o-projeto">Instalação e Execução</a> •
+  <a href="#-como-usar-o-projeto">Como Usar</a> •
+  <a href="#-tecnologias-utilizadas">Tecnologias</a>
+</p>
+
+<p align="center">
+  <a href="#-melhorias-futuras">Melhorias Futuras</a> •
+  <a href="#-como-contribuir">Como Contribuir</a> •
+  <a href="#-contribuidores">Contribuidores</a> •
   <a href="#-licença">Licença</a>
 </p>
 
-<!-- CONTEÚDO EM PORTUGUÊS AQUI -->
-
-<!-- VERSÃO EM INGLÊS -->
-
-<!-- PROJECT UNDER DEVELOPMENT -->
-<h1 align="center">
-  🚧 {Repository Name} - Under Construction 🚧
-</h1>
-
-<!-- COMPLETED PROJECT -->
-<h1 align="center">
-  🚀✅ {Repository Name} - Completed ✅🚀
-</h1>
-
-<!-- ENGLISH MENU ANCHOR -->
-<a id="menu-en"></a>
-
-<!-- NAVIGATION MENU | ENGLISH -->
-<p align="center">
-  <strong>🇺🇸 English:</strong><br>
-  <a href="#-about-the-project">About</a> •
-  <a href="#-objectives">Objectives</a> •
-  <a href="#-features">Features</a> •
-  <a href="#-technologies-used">Technologies</a> •
-  <a href="#-project-structure">Structure</a> •
-  <a href="#-how-to-run">How to run</a> •
-  <a href="#-demo">Demo</a> •
-  <a href="#-future-improvements">Future improvements</a> •
-  <a href="#-author">Author</a> •
-  <a href="#-license">License</a>
-</p>
 ---
 
-<!-- CONTENT IN ENGLISH HERE -->
+<!-- NAVIGATION MENU | ENGLISH -->
+<a id="menu-en"></a>
+
+<p align="center">
+  <strong>🇺🇸 English</strong>
+</p>
+
+<p align="center">
+  <a href="#-deliverable-description">Deliverable Description</a> •
+  <a href="#-about-the-project">About the Project</a> •
+  <a href="#-features">Features</a> •
+  <a href="#-layout">Layout</a> •
+  <a href="#-widgets">Widgets</a> •
+  <a href="#-demo">Demo</a>
+</p>
+
+<p align="center">
+  <a href="#-prerequisites">Prerequisites</a> •
+  <a href="#-how-to-install-and-run-the-project">Installation and Execution</a> •
+  <a href="#-how-to-use-the-project">How to Use</a> •
+  <a href="#-technologies-used">Technologies</a>
+</p>
+
+<p align="center">
+  <a href="#-future-improvements">Future Improvements</a> •
+  <a href="#-how-to-contribute">How to Contribute</a> •
+  <a href="#-contributors">Contributors</a> •
+  <a href="#-license">License</a>
+</p>
+
+---
