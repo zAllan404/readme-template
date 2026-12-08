@@ -9,6 +9,7 @@
   <a href="#menu-en">🇺🇸 English</a>
 </p>
 
+---
 
 <h1 align="center">
   🚀 {Nome do Projeto} | Concluído ✅
