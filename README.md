@@ -99,4 +99,22 @@ Ao final do desenvolvimento, espera-se disponibilizar uma solução que permita 
   <a href="#-license">License</a>
 </p>
 
+## 📌 Deliverable Description
+
+The main deliverable of this project is **{Describe the product, system, or solution being developed}**, created with the purpose of {briefly explain the objective of the deliverable}.
+
+By the end of development, the goal is to provide a solution that allows users to {describe the expected outcome and what users will be able to accomplish}.
+
+### 📦 What Will Be Delivered?
+
+- **{Main Product}:** {Description of what will be developed}.
+- **Source Code:** {Files and code used to implement the project}.
+- **Documentation:** {Installation, configuration, and usage instructions}.
+- **Demonstration:** {Visual presentation of how the project works}.
+- **{Additional Material}:** {Other relevant materials, if applicable}.
+
+### 🎯 Expected Outcome
+
+{Describe the results expected from the project, the benefits provided, and how the solution will meet the proposed objective.}
+
 ---
