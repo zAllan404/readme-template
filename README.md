@@ -660,18 +660,25 @@ Agradecemos a todos que contribuíram para o desenvolvimento e a evolução dest
 </p>
 
 ---
-
 <!-- ====================================================== -->
 <!-- 📄 LICENÇA                                              -->
 <!-- ====================================================== -->
 
+<!-- ÂNCORA DA SEÇÃO DE LICENÇA EM PORTUGUÊS -->
 <a id="pt-licenca"></a>
 
 ## 📄 Licença
 
-Este projeto está licenciado sob a licença **{Nome da Licença}**.
+Este projeto está licenciado sob a **Licença MIT**.
 
-Consulte o arquivo [LICENSE](LICENSE) para obter mais informações sobre os termos de uso, distribuição e modificação do projeto.
+A Licença MIT permite o uso, cópia, modificação, distribuição e utilização comercial do software, desde que o aviso de copyright e o texto da licença sejam mantidos.
+
+Consulte o arquivo [LICENSE](LICENSE) para conhecer os termos completos da licença.
+
+<!-- Link para retornar ao menu em português -->
+<p align="right">
+  <a href="#menu-pt">⬆️ Voltar ao menu</a>
+</p>
 
 <!-- Link para retornar ao menu em português -->
 <p align="right">
