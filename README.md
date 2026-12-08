@@ -32,7 +32,7 @@
 
 <!-- MENU DE NAVEGAÇÃO | PORTUGUÊS -->
 <p align="center">
-  <strong>🇧🇷 Português (Brasil):</strong><br>
+  <strong>🇧🇷 Português:</strong><br>
   <a href="#-sobre-o-projeto">Sobre</a> •
   <a href="#-objetivos">Objetivos</a> •
   <a href="#-funcionalidades">Funcionalidades</a> •
@@ -41,11 +41,9 @@
   <a href="#-como-executar">Como executar</a> •
   <a href="#-demonstração">Demonstração</a> •
   <a href="#-melhorias-futuras">Melhorias futuras</a> •
-  <a href="#-contribuidores">Contribuidores</a> •
+  <a href="#-autor">Autor</a> •
   <a href="#-licença">Licença</a>
 </p>
-
----
 
 <!-- CONTEÚDO EM PORTUGUÊS AQUI -->
 
@@ -75,10 +73,9 @@
   <a href="#-how-to-run">How to run</a> •
   <a href="#-demo">Demo</a> •
   <a href="#-future-improvements">Future improvements</a> •
-  <a href="#-contributors">Contributors</a> •
+  <a href="#-author">Author</a> •
   <a href="#-license">License</a>
 </p>
-
 ---
 
 <!-- CONTENT IN ENGLISH HERE -->
