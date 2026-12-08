@@ -25,16 +25,10 @@
   <a href="#-layout">Layout</a> •
   <a href="#-widgets">Widgets</a> •
   <a href="#-demonstração">Demonstração</a>
-</p>
-
-<p align="center">
   <a href="#-pré-requisitos">Pré-requisitos</a> •
   <a href="#-como-instalar-e-rodar-o-projeto">Instalação e Execução</a> •
   <a href="#-como-usar-o-projeto">Como Usar</a> •
   <a href="#-tecnologias-utilizadas">Tecnologias</a>
-</p>
-
-<p align="center">
   <a href="#-melhorias-futuras">Melhorias Futuras</a> •
   <a href="#-como-contribuir">Como Contribuir</a> •
   <a href="#-contribuidores">Contribuidores</a> •
