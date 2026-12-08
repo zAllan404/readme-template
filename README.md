@@ -31,7 +31,7 @@
 
 <!-- Menu de navegação -->
 <p align="center">
-  <strong>🇧🇷 Português:</strong><br>
+  <strong>🇧🇷 Português (Brasil):</strong><br>
   <a href="#-sobre-o-projeto">Sobre</a> •
   <a href="#-objetivos">Objetivos</a> •
   <a href="#-funcionalidades">Funcionalidades</a> •
