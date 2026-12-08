@@ -1,7 +1,7 @@
 <!-- SELETOR DE IDIOMA | LANGUAGE SELECTOR -->
-<h2 align="center">
+<h1 align="center">
   🌎 Selecione seu idioma | Select your language
-</h2>
+</h1>
 
 <p align="center">
   <a href="#menu-pt">🇧🇷 Português (Brasil)</a>
@@ -11,7 +11,9 @@
 
 ---
 
-<h1> 🚧 {Nome do Projeto} | Em Construção </h1>
+<h1 align="center">
+  🚧 {Nome do Projeto} | Em Construção 🚧
+</h1>
 
 <!-- MENU DE NAVEGAÇÃO | PORTUGUÊS -->
 <a id="menu-pt"></a>
@@ -39,7 +41,9 @@
 
 ---
 
-<h1> 🚧 {Project Name} | Under Construction </h1>
+<h1 align="center">
+  🚧 {Project Name} | Under Construction 🚧
+</h1>
 
 <!-- NAVIGATION MENU | ENGLISH -->
 <a id="menu-en"></a>
