@@ -86,6 +86,28 @@ O projeto é direcionado a {descreva o público-alvo}, proporcionando {explique 
 
 ---
 
+## ⚙️ Funcionalidades
+
+Esta seção apresenta os principais recursos e funcionalidades disponíveis no **{Nome do Projeto}**, incluindo os recursos implementados, em desenvolvimento e planejados.
+
+### ✅ Funcionalidades Implementadas
+
+- [x] **{Nome da funcionalidade}:** {Descreva o que essa funcionalidade faz}.
+- [x] **{Nome da funcionalidade}:** {Explique como esse recurso funciona}.
+- [x] **{Nome da funcionalidade}:** {Descreva sua finalidade e contribuição para o projeto}.
+
+### 🚧 Funcionalidades em Desenvolvimento
+
+- [ ] **{Nome da funcionalidade}:** {Descreva o recurso que está sendo desenvolvido}.
+- [ ] **{Nome da funcionalidade}:** {Explique o que será implementado}.
+
+### 🔮 Funcionalidades Planejadas
+
+- [ ] **{Nome da funcionalidade}:** {Descreva o recurso planejado para futuras versões}.
+- [ ] **{Nome da funcionalidade}:** {Explique a melhoria ou recurso que pretende adicionar}.
+
+---
+
 <!-- PROJECT'S TITLE -->
 
 <h1 align="center">
@@ -160,3 +182,23 @@ The project is intended for {describe the target audience}, providing {explain t
 ### 👥 Target Audience
 
 {Describe the main users or beneficiaries of the project.}
+
+## ⚙️ Features
+
+This section presents the main features and resources available in **{Project Name}**, including implemented, ongoing, and planned features.
+
+### ✅ Implemented Features
+
+- [x] **{Feature Name}:** {Describe what this feature does}.
+- [x] **{Feature Name}:** {Explain how this feature works}.
+- [x] **{Feature Name}:** {Describe its purpose and contribution to the project}.
+
+### 🚧 Features in Development
+
+- [ ] **{Feature Name}:** {Describe the feature currently being developed}.
+- [ ] **{Feature Name}:** {Explain what will be implemented}.
+
+### 🔮 Planned Features
+
+- [ ] **{Feature Name}:** {Describe the feature planned for future versions}.
+- [ ] **{Feature Name}:** {Explain the improvement or feature you intend to add}.
