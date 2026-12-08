@@ -189,16 +189,9 @@ Esta seção apresenta os principais recursos e funcionalidades disponíveis no 
   🚀 {Project Name} | Completed ✅
 </h1>
 
-<!--
-  ALTERNATIVE MODEL: PROJECT UNDER DEVELOPMENT
-
-  If the project is still being developed,
-  replace the title above with this:
-
-  <h1 align="center">
-    🚧 {Project Name} | Under Construction 🚧
-  </h1>
--->
+<h1 align="center">
+  🚧 {Project Name} | Under Construction 🚧
+</h1>
 
 <!-- Link to return to the language selector -->
 <p align="center">
