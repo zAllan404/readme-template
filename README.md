@@ -56,17 +56,11 @@
   <a href="#-features">Features</a> •
   <a href="#-layout">Layout</a> •
   <a href="#-widgets">Widgets</a> •
-  <a href="#-demo">Demo</a>
-</p>
-
-<p align="center">
+  <a href="#-demo">Demo</a> •
   <a href="#-prerequisites">Prerequisites</a> •
   <a href="#-how-to-install-and-run-the-project">Installation and Execution</a> •
   <a href="#-how-to-use-the-project">How to Use</a> •
-  <a href="#-technologies-used">Technologies</a>
-</p>
-
-<p align="center">
+  <a href="#-technologies-used">Technologies</a> •
   <a href="#-future-improvements">Future Improvements</a> •
   <a href="#-how-to-contribute">How to Contribute</a> •
   <a href="#-contributors">Contributors</a> •
