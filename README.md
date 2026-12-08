@@ -12,6 +12,12 @@
 ---
 
 <h1 align="center">
+  🚀 {Nome do Projeto} | Concluído ✅
+</h1>
+
+---
+
+<h1 align="center">
   🚧 {Nome do Projeto} | Em Construção 🚧
 </h1>
 
@@ -38,6 +44,13 @@
   <a href="#-contribuidores">Contribuidores</a> •
   <a href="#-licença">Licença</a>
 </p>
+
+---
+<!-- PROJECT'S TITLE -->
+
+<h1 align="center">
+  🚀 {Project Name} | Completed ✅
+</h1>
 
 ---
 
