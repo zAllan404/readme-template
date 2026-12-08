@@ -1,5 +1,19 @@
+<!-- SELETOR DE IDIOMA | LANGUAGE SELECTOR -->
+<h2 align="center">
+  🌎 Selecione seu idioma | Select your language
+</h2>
 
+<p align="center">
+  <a href="#-português-brasil">
+    🇧🇷 Português (Brasil)
+  </a>
+	
+  <a href="#-english">
+    🇺🇸 English
+  </a>
+</p>
 
+---
 
 <!-- Versão em português brasileiro -->
 
@@ -26,7 +40,7 @@
   <a href="#-como-executar">Como executar</a> •
   <a href="#-demonstração">Demonstração</a> •
   <a href="#-melhorias-futuras">Melhorias futuras</a> •
-  <a href="#-autor">Autor</a> •
+  <a href="#-contribuidores">Contribuidores</a> •
   <a href="#-licença">Licença</a>
 </p>
 
@@ -53,6 +67,6 @@
   <a href="#-how-to-run">How to run</a> •
   <a href="#-demo">Demo</a> •
   <a href="#-future-improvements">Future improvements</a> •
-  <a href="#-author">Author</a> •
+  <a href="#-contributors">Contributors</a> •
   <a href="#-license">License</a>
 </p>
