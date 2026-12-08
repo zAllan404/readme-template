@@ -64,6 +64,28 @@ Ao final do desenvolvimento, espera-se disponibilizar uma solução que permita 
 
 ---
 
+## 📖 Sobre o Projeto
+
+O **{Nome do Projeto}** é um projeto desenvolvido com o objetivo de {descreva o propósito principal do projeto}.
+
+A ideia surgiu a partir da necessidade de {explique o contexto, a situação ou o problema que motivou o desenvolvimento}, buscando oferecer uma solução {descreva as principais características da solução}.
+
+O projeto é direcionado a {descreva o público-alvo}, proporcionando {explique os benefícios e as possibilidades de utilização}.
+
+### 🎯 Problema que o Projeto Busca Resolver
+
+{Descreva o problema, dificuldade ou necessidade que motivou a criação do projeto.}
+
+### 💡 Solução Proposta
+
+{Explique como o projeto pretende solucionar o problema identificado e quais recursos serão utilizados para isso.}
+
+### 👥 Público-Alvo
+
+{Descreva quem são os principais usuários ou beneficiários do projeto.}
+
+---
+
 <!-- PROJECT'S TITLE -->
 
 <h1 align="center">
@@ -118,3 +140,23 @@ By the end of development, the goal is to provide a solution that allows users t
 {Describe the results expected from the project, the benefits provided, and how the solution will meet the proposed objective.}
 
 ---
+
+## 📖 About the Project
+
+**{Project Name}** is a project developed with the purpose of {describe the main purpose of the project}.
+
+The idea emerged from the need to {explain the context, situation, or problem that motivated the development}, aiming to provide a {describe the main characteristics of the proposed solution} solution.
+
+The project is intended for {describe the target audience}, providing {explain the benefits and possible uses of the project}.
+
+### 🎯 Problem the Project Aims to Solve
+
+{Describe the problem, difficulty, or need that motivated the creation of the project.}
+
+### 💡 Proposed Solution
+
+{Explain how the project intends to solve the identified problem and which resources will be used to achieve this.}
+
+### 👥 Target Audience
+
+{Describe the main users or beneficiaries of the project.}
